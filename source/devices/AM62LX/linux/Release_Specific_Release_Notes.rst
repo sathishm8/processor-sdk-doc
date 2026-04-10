@@ -34,47 +34,29 @@ status for all packages included in this release. The manifest can be
 found on the SDK download page or in the installed directory as indicated below.
 
 -  Linux Manifest:  :file:`<PSDK_PATH>/manifest/software_manifest.htm`
--  Debian Manifest: `TI debian software manifest 11.01.16.13
-   <https://dr-download.ti.com/software-development/software-development-kit-sdk/MD-YjEeNKJJjt/11.01.16.13/software_manifest_debian_am62lxx-evm_am62lxx-evm.htm>`__
 
-Release 11.02.08.02
+Release 12.00.00.07
 ===================
 
-Released on Dec 2025
+Released on Apr 2026
 
 What's new
 ----------
 
 **Processor SDK Linux AM62LX Release has following new features:**
 
-  - Supported AM62Lx SR1.1 Only
-  - New 2-Stage A53 Boot Flow including OPTEE
-  - Low Power Mode: DeepSleep Wakeup Event - UART, GPIO, CPUFreq Framework with DFS
-  - Added support for McASP async mode: independent transmit (playback) and receive (capture) clocking
-  - Kernel: :ref:`DTHEv2 Crypto Accelerator <DTHEv2-Crypto-Accelerator>` OPTEE TRNG
-  - Support for multiple Linux distributions, such as Yocto, Debian and Buildroot
-
-**Key Release References:**
-
-  - Tools: :ref:`K3conf <How-to-use-k3conf-label>`
-  - U-Boot: :ref:`User and Reduced Bootmode OTP Programming  <programming-user-otp-fuses-label>`
-  - U-Boot: :ref:`Key writer lite Programming <key-writer-lite-label>`
-  - Kernel: :ref:`DTHEv2 Crypto Accelerator <DTHEv2-Crypto-Accelerator>`
-  - RT Kernel : Real-Time Linux Interrupt Latency numbers here - :ref:`RT Interrupt Latencies <RT-linux-performance>`
-  - Support for Wifi with M2 CC33xx cards - :ref:`How to Enable M.2-CC33xx in Linux <enable_m2cc3301>`
-  - Out-of-Box experience based on LVGL (Light and Versatile Graphics Library) - :ref:`TI LVGL Demo - User Guide <TI-LVGL-Demo-User-Guide-label>`
+  - First 2026 LTS Reference Release Including RT combined branch model.
+  - Falcon Boot mode support enabled `Falcon-Boot <https://docs.u-boot.org/en/v2026.01/board/ti/am62x_sk.html#falcon-mode>`__
 
 **Component version:**
 
-  - Kernel (Including RT) 6.12.57
-  - U-Boot 2025.01
-  - Toolchain GCC 13.4
-  - OPTEE 4.7.0
-  - ATF 2.12+
-  - TIFS Firmware `v11.02.05 <https://software-dl.ti.com/tisci/esd/11_02_05/release_notes/release_notes.html>`__ (Click on the link for more information)
-  - Yocto scarthgap 5.0
-  - Armbian-based Debian 13 (Trixie)
-  - Buildroot 2024.11.1
+  - Kernel (Including RT) 6.18.13
+  - U-Boot 2026.01
+  - Toolchain GCC 15.2
+  - OPTEE 4.9.0+
+  - ATF 2.14+
+  - TIFS Firmware `v12.00.02 <https://software-dl.ti.com/tisci/esd/12_00_02/release_notes/release_notes.html>`__ (Click on the link for more information)
+  - Yocto master
 
 .. _release-specific-build-information:
 
@@ -218,15 +200,6 @@ Issues Resolved
    :header: "Record ID", "Title"
    :widths: 15, 70
 
-   "`EXT_SITMPUSW-174 <https://sir.ext.ti.com/jira/browse/EXT_SITMPUSW-174>`_","UDMA: HC/UHC channel allocation fails due to RM config mismatch with CSL defines"
-   "`EXT_EP-13129 <https://sir.ext.ti.com/jira/browse/EXT_EP-13129>`_","cpsw: probe failed if CONFIG_DEBUG_FS is disabled"
-   "`EXT_EP-13135 <https://sir.ext.ti.com/jira/browse/EXT_EP-13135>`_","Linux SDK docs: inconsistent TF-A git repo URL's"
-   "`EXT_EP-12970 <https://sir.ext.ti.com/jira/browse/EXT_EP-12970>`_","AM6x - Sitara Socs MCASP and BCDMA issue"
-   "`EXT_EP-12226 <https://sir.ext.ti.com/jira/browse/EXT_EP-12226>`_","Backport ""board: ti: common: Kconfig: add CMD_CACHE"" into TI U-Boot Tree"
-   "`EXT_EP-13147 <https://sir.ext.ti.com/jira/browse/EXT_EP-13147>`_","padconfig: ST_EN bit not preserved"
-   "`EXT_EP-13171 <https://sir.ext.ti.com/jira/browse/EXT_EP-13171>`_","AM62L Disable DPI when not used"
-   "`EXT_EP-13172 <https://sir.ext.ti.com/jira/browse/EXT_EP-13172>`_","AM62L: RTC+DDR resume failure with dwc3_ti_resume"
-   "`EXT_EP-13175 <https://sir.ext.ti.com/jira/browse/EXT_EP-13175>`_","AM62L: Suspend-Resume (RTC+DDR): eth0: failed to start"
 
 Issues Open
 -----------
@@ -234,8 +207,4 @@ Issues Open
    :header: "Record ID", "Title"
    :widths: 15, 70
 
-   "`EXT_EP-13124 <https://sir.ext.ti.com/jira/browse/EXT_EP-13124>`_","AM62L two stage BL booting from redundant GPMC-NAND partition"
-   "`EXT_EP-12980 <https://sir.ext.ti.com/jira/browse/EXT_EP-12980>`_","AM62L: Random kernel crash observed on stress test"
-   "`EXT_EP-13145 <https://sir.ext.ti.com/jira/browse/EXT_EP-13145>`_","AM62L: Network stability issues"
-   "`EXT_EP-12979 <https://sir.ext.ti.com/jira/browse/EXT_EP-12979>`_","AM62L: Suspend-Resume (RTC+DDR): davinci_mdio timed out waiting for user access"
-
+   "`EXT_EP-13124 <https://sir.ext.ti.com/jira/browse/EXT_EP-13319>`_","[AM62L OSPI NOR] Fix OSPI NOR Flash random corruption in IO"
